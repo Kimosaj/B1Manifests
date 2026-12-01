@@ -3,12 +3,14 @@
   "id": "hope-tv",
   "name": "Hope TV",
   "logos": {
-    "light": "https://images.hopesoftware.org/resize/L3dfNTAwX19xXzgwL2hvcGUtaW1hZ2VzLzYyNTU1ZTU4NTYxYWIwOGRjMTBiMGY2ZC9BSlExNzA2NjA0NDc0NTYwLnN2Zw/w_500__q_80/hope-images/62555e58561ab08dc10b0f6d/AJQ1706604474560.svg",
-    "dark": "https://images.hopesoftware.org/resize/L3dfNTAwX19xXzgwL2hvcGUtaW1hZ2VzLzYyNTU1ZTU4NTYxYWIwOGRjMTBiMGY2ZC80NVQxNzIxMzQwMTExMzE2LnN2Zw/w_500__q_80/hope-images/62555e58561ab08dc10b0f6d/45T1721340111316.svg"
+    "light": "",
+    "dark": ""
   },
   "hosts": [
     "customer-x8zydurm357k8j9p.cloudflarestream.com",
-    "hopetv.de"
+    "hopetv.de",
+    "frontend-api.hopeplatform.org",
+    "images.hopesoftware.org"
   ],
   "requiresAuth": false,
   "capabilities": {
@@ -23,17 +25,924 @@
       "id": "hope-tv-live",
       "title": "Hope TV – Livestream",
       "url": "https://customer-x8zydurm357k8j9p.cloudflarestream.com/5b46490d20cdd87fcac238b0027813e0/manifest/video.m3u8"
-    }
+    },
+    "wortZumTag": [
+      {
+        "id": "wort-zum-tag-1",
+        "title": "1. Dezember 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F1-dezember-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AzAaes0VgIso%2F720p%2FDEU_HCTV_0080_0700_013730_20261201_3.mp4",
+        "seconds": 178,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Mon, 30 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/1-dezember-2026"
+      },
+      {
+        "id": "wort-zum-tag-2",
+        "title": "30. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F30-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AYmcKI6qYZpX%2F720p%2FDEU_HCTV_0080_0699_013730_20261130_2.mp4",
+        "seconds": 216,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sun, 29 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/30-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-3",
+        "title": "29. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F29-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AL7Qr2bE58N6%2F720p%2FDEU_HCTV_0080_0698_013730_20261129_1.mp4",
+        "seconds": 191,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sat, 28 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/29-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-4",
+        "title": "28. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F28-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AqTiCWngpFLV%2F720p%2FDEU_HCTV_0080_0697_013730_20261128_7.mp4",
+        "seconds": 170,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Fri, 27 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/28-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-5",
+        "title": "27. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F27-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AbAIkL6J0TpA%2F720p%2FDEU_HCTV_0080_0696_013730_20261127_6.mp4",
+        "seconds": 221,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Thu, 26 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/27-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-6",
+        "title": "26. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F26-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3A6CZhVC0oktU%2F720p%2FDEU_HCTV_0080_0695_013730_20261126_5.mp4",
+        "seconds": 210,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Wed, 25 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/26-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-7",
+        "title": "25. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F25-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3APUwZRo2YsIU%2F720p%2FDEU_HCTV_0080_0694_013730_20261125_4.mp4",
+        "seconds": 176,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Tue, 24 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/25-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-8",
+        "title": "24. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F24-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3ACoyiIUdIrUP%2F720p%2FDEU_HCTV_0080_0693_013730_20261124_3.mp4",
+        "seconds": 169,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Mon, 23 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/24-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-9",
+        "title": "23. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F23-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AH7kVug8VFl1%2F720p%2FDEU_HCTV_0080_0692_013730_20261123_2.mp4",
+        "seconds": 202,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sun, 22 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/23-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-10",
+        "title": "22. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F22-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3A0KhutJK8vFD%2F720p%2FDEU_HCTV_0080_0691_013730_20261122_1.mp4",
+        "seconds": 201,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sat, 21 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/22-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-11",
+        "title": "21. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F21-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3A23HaMT3W2MM%2F720p%2FDEU_HCTV_0080_0690_013730_20261121_7.mp4",
+        "seconds": 154,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Fri, 20 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/21-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-12",
+        "title": "20. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F20-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AvfMeYpwTjQk%2F720p%2FDEU_HCTV_0080_0689_013730_20261120_6.mp4",
+        "seconds": 177,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Thu, 19 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/20-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-13",
+        "title": "19. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F19-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3Aw049Ake4wmA%2F720p%2FDEU_HCTV_0080_0688_013730_20261119_5.mp4",
+        "seconds": 174,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Wed, 18 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/19-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-14",
+        "title": "18. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F18-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3ABRvjN6tQBpG%2F720p%2FDEU_HCTV_0080_0687_013730_20261118_4.mp4",
+        "seconds": 221,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Tue, 17 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/18-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-15",
+        "title": "17. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F17-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AMZ8tayYov0k%2F720p%2FDEU_HCTV_0080_0686_013730_20261117_3.mp4",
+        "seconds": 241,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Mon, 16 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/17-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-16",
+        "title": "16. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F16-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AidDlNrhKnw9%2F720p%2FDEU_HCTV_0080_0685_013730_20261116_2.mp4",
+        "seconds": 212,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sun, 15 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/16-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-17",
+        "title": "15. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F15-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AKy3PzLQx0ih%2F720p%2FDEU_HCTV_0080_0684_013730_20261115_1.mp4",
+        "seconds": 186,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sat, 14 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/15-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-18",
+        "title": "14. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F14-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3A4cpfSYEbBFy%2F720p%2FDEU_HCTV_0080_0683_013730_20261114_7.mp4",
+        "seconds": 217,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Fri, 13 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/14-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-19",
+        "title": "13. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F13-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3A3SywkEpCZOW%2F720p%2FDEU_HCTV_0080_0682_013730_20261113_6.mp4",
+        "seconds": 194,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Thu, 12 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/13-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-20",
+        "title": "12. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F12-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AOedTEygBwMs%2F720p%2FDEU_HCTV_0080_0681_013730_20261112_5.mp4",
+        "seconds": 192,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Wed, 11 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/12-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-21",
+        "title": "11. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F11-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AaZrfm4bPqj5%2F720p%2FDEU_HCTV_0080_0680_013730_20261111_4.mp4",
+        "seconds": 200,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Tue, 10 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/11-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-22",
+        "title": "10. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F10-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AzzoPLRN9j93%2F720p%2FDEU_HCTV_0080_0679_013730_20261110_3.mp4",
+        "seconds": 191,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Mon, 09 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/10-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-23",
+        "title": "9. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F9-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AkgvXeFTcvvG%2F720p%2FDEU_HCTV_0080_0678_013730_20261109_2.mp4",
+        "seconds": 185,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sun, 08 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/9-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-24",
+        "title": "8. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F8-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AbYyMtW0IhRF%2F720p%2FDEU_HCTV_0080_0677_013730_20261108_1.mp4",
+        "seconds": 182,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sat, 07 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/8-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-25",
+        "title": "7. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F7-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3A6rmIoA3m94c%2F720p%2FDEU_HCTV_0080_0676_013730_20261107_7.mp4",
+        "seconds": 173,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Fri, 06 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/7-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-26",
+        "title": "6. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F6-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AGAa6I63w8kM%2F720p%2FDEU_HCTV_0080_0675_013730_20261106_6.mp4",
+        "seconds": 198,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Thu, 05 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/6-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-27",
+        "title": "5. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F5-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AZBHi64LAnEG%2F720p%2FDEU_HCTV_0080_0674_013730_20261105_5.mp4",
+        "seconds": 176,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Wed, 04 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/5-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-28",
+        "title": "4. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F4-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AyPioDfBcmxZ%2F720p%2FDEU_HCTV_0080_0673_013730_20261104_4.mp4",
+        "seconds": 175,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Tue, 03 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/4-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-29",
+        "title": "3. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F3-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3A4TdjNeDDUTv%2F720p%2FDEU_HCTV_0080_0672_013730_20261103_3.mp4",
+        "seconds": 229,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Mon, 02 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/3-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-30",
+        "title": "2. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F2-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AdF8Ae0UN7gu%2F720p%2FDEU_HCTV_0080_0671_013730_20261102_2.mp4",
+        "seconds": 187,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sun, 01 Nov 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/2-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-31",
+        "title": "1. November 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F1-november-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AprpV8hyqexL%2F720p%2FDEU_HCTV_0080_0670_013730_20261101_1.mp4",
+        "seconds": 208,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sat, 31 Oct 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/1-november-2026"
+      },
+      {
+        "id": "wort-zum-tag-32",
+        "title": "31. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F31-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AY9PNRGXfANY%2F720p%2FDEU_HCTV_0080_0669_013730_20261031_7.mp4",
+        "seconds": 195,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Fri, 30 Oct 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/31-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-33",
+        "title": "30. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F30-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3ARLKRTibXy2H%2F720p%2FDEU_HCTV_0080_0668_013730_20261030_6.mp4",
+        "seconds": 225,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Thu, 29 Oct 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/30-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-34",
+        "title": "29. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F29-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3Akh7wfrnAinY%2F720p%2FDEU_HCTV_0080_0667_013730_20261029_5.mp4",
+        "seconds": 186,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Wed, 28 Oct 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/29-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-35",
+        "title": "28. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F28-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AXh986GoOm31%2F720p%2FDEU_HCTV_0080_0666_013730_20261028_4.mp4",
+        "seconds": 192,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Tue, 27 Oct 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/28-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-36",
+        "title": "27. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F27-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AUOt1I9PwRSn%2F720p%2FDEU_HCTV_0080_0665_013730_20261027_3.mp4",
+        "seconds": 184,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Mon, 26 Oct 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/27-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-37",
+        "title": "26. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F26-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AHQYbKSj0ves%2F720p%2FDEU_HCTV_0080_0664_013730_20261026_2.mp4",
+        "seconds": 291,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sun, 25 Oct 2026 23:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/26-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-38",
+        "title": "25. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F25-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AMR1ItODfvW4%2F720p%2FDEU_HCTV_0080_0663_013730_20261025_1.mp4",
+        "seconds": 175,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sat, 24 Oct 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/25-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-39",
+        "title": "24. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F24-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AlC8tu8LHw9N%2F720p%2FDEU_HCTV_0080_0662_013730_20261024_7.mp4",
+        "seconds": 171,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Fri, 23 Oct 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/24-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-40",
+        "title": "23. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F23-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AoI7lHdBsmXF%2F720p%2FDEU_HCTV_0080_0661_013730_20261023_6.mp4",
+        "seconds": 171,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Thu, 22 Oct 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/23-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-41",
+        "title": "22. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F22-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AwnRlgcckEtJ%2F720p%2FDEU_HCTV_0080_0660_013730_20261022_5.mp4",
+        "seconds": 227,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Wed, 21 Oct 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/22-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-42",
+        "title": "21. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F21-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AiyXSV7ZQbRy%2F720p%2FDEU_HCTV_0080_0659_013730_20261021_4.mp4",
+        "seconds": 176,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Tue, 20 Oct 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/21-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-43",
+        "title": "20. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F20-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3ARrwCfGp68KP%2F720p%2FDEU_HCTV_0080_0658_013730_20261020_3.mp4",
+        "seconds": 196,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Mon, 19 Oct 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/20-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-44",
+        "title": "19. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F19-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AsLWJUeebDd1%2F720p%2FDEU_HCTV_0080_0657_013730_20261019_2.mp4",
+        "seconds": 208,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sun, 18 Oct 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/19-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-45",
+        "title": "18. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F18-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3A7MAVPMesluc%2F720p%2FDEU_HCTV_0080_0656_013730_20261018_1.mp4",
+        "seconds": 184,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sat, 17 Oct 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/18-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-46",
+        "title": "17. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F17-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3A3w8YEA7sNWr%2F720p%2FDEU_HCTV_0080_0655_013730_20261017_7.mp4",
+        "seconds": 181,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Fri, 16 Oct 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/17-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-47",
+        "title": "16. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F16-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AePYuS2II6ku%2F720p%2FDEU_HCTV_0080_0654_013730_20261016_6.mp4",
+        "seconds": 186,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Thu, 15 Oct 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/16-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-48",
+        "title": "15. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F15-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AfWtOwFyUGaJ%2F720p%2FDEU_HCTV_0080_0653_013730_20261015_5.mp4",
+        "seconds": 185,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Wed, 14 Oct 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/15-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-49",
+        "title": "14. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F14-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AsjKjfezwzG9%2F720p%2FDEU_HCTV_0080_0652_013730_20261014_4.mp4",
+        "seconds": 176,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Tue, 13 Oct 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/14-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-50",
+        "title": "13. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F13-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AuHXfyhlNj14%2F720p%2FDEU_HCTV_0080_0651_013730_20261013_3.mp4",
+        "seconds": 180,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Mon, 12 Oct 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/13-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-51",
+        "title": "12. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F12-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AU4z51ZatP5L%2F720p%2FDEU_HCTV_0080_0650_013730_20261012_2.mp4",
+        "seconds": 299,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sun, 11 Oct 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/12-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-52",
+        "title": "11. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F11-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AWNtpPJCGNMj%2F720p%2FDEU_HCTV_0080_0649_013730_20261011_1.mp4",
+        "seconds": 174,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sat, 10 Oct 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/11-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-53",
+        "title": "10. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F10-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AQJ1NemZHx6V%2F720p%2FDEU_HCTV_0080_0648_013730_20261010_7.mp4",
+        "seconds": 181,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Fri, 09 Oct 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/10-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-54",
+        "title": "9. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F9-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3Acqlg0sRRysv%2F720p%2FDEU_HCTV_0080_0647_013730_20261009_6.mp4",
+        "seconds": 176,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Thu, 08 Oct 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/9-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-55",
+        "title": "8. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F8-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3A1pQcWBJz4Cc%2F720p%2FDEU_HCTV_0080_0646_013730_20261008_5.mp4",
+        "seconds": 204,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Wed, 07 Oct 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/8-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-56",
+        "title": "7. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F7-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AjsyOexNseZc%2F720p%2FDEU_HCTV_0080_0645_013730_20261007_4.mp4",
+        "seconds": 196,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Tue, 06 Oct 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/7-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-57",
+        "title": "6. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F6-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3ASvfNViA3IPs%2F720p%2FDEU_HCTV_0080_0644_013730_20261006_3.mp4",
+        "seconds": 161,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Mon, 05 Oct 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/6-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-58",
+        "title": "5. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F5-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AY1eZ1Lz7JPj%2F720p%2FDEU_HCTV_0080_0643_013730_20261005_2.mp4",
+        "seconds": null,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sun, 04 Oct 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/5-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-59",
+        "title": "4. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F4-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AwXVep0AK9pj%2F720p%2FDEU_HCTV_0080_0642_013730_20261004_1.mp4",
+        "seconds": 210,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sat, 03 Oct 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/4-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-60",
+        "title": "3. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F3-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AjpX2fcUB1CW%2F720p%2FDEU_HCTV_0080_0641_013730_20261003_7.mp4",
+        "seconds": null,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Fri, 02 Oct 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/3-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-61",
+        "title": "2. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F2-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3Ammje93qwgV3%2F720p%2FDEU_HCTV_0080_0640_013730_20261002_6.mp4",
+        "seconds": 224,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Thu, 01 Oct 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/2-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-62",
+        "title": "1. Oktober 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F1-oktober-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AkGC7TD9K4tg%2F720p%2FDEU_HCTV_0080_0639_013730_20261001_5.mp4",
+        "seconds": null,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Wed, 30 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/1-oktober-2026"
+      },
+      {
+        "id": "wort-zum-tag-63",
+        "title": "30. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F30-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3A0KmBn5hpvrT%2F720p%2FDEU_HCTV_0080_0638_013730_20260930_4.mp4",
+        "seconds": 195,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Tue, 29 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/30-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-64",
+        "title": "29. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F29-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3A2vlYwRWHIHU%2F720p%2FDEU_HCTV_0080_0637_013730_20260929_3.mp4",
+        "seconds": 194,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Mon, 28 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/29-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-65",
+        "title": "28. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F28-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AmntFedkzfR7%2F720p%2FDEU_HCTV_0080_0636_013730_20260928_2.mp4",
+        "seconds": 236,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sun, 27 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/28-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-66",
+        "title": "27. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F27-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AYVl6yVJZAA0%2F720p%2FDEU_HCTV_0080_0635_013730_20260927_1.mp4",
+        "seconds": 171,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sat, 26 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/27-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-67",
+        "title": "26. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F26-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AyT1n7515vGU%2F720p%2FDEU_HCTV_0080_0634_013730_20260926_7.mp4",
+        "seconds": 183,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Fri, 25 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/26-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-68",
+        "title": "25. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F25-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3APaTbRz2uES7%2F720p%2FDEU_HCTV_0080_0633_013730_20260925_6.mp4",
+        "seconds": 203,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Thu, 24 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/25-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-69",
+        "title": "24. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F24-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3A3mQi3k2hZcW%2F720p%2FDEU_HCTV_0080_0632_013730_20260924_5.mp4",
+        "seconds": 161,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Wed, 23 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/24-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-70",
+        "title": "23. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F23-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3Ajsle3oNUoQ6%2F720p%2FDEU_HCTV_0080_0631_013730_20260923_4.mp4",
+        "seconds": 180,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Tue, 22 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/23-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-71",
+        "title": "22. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F22-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3A9cpIPPyIRPd%2F720p%2FDEU_HCTV_0080_0630_013730_20260922_3.mp4",
+        "seconds": 201,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Mon, 21 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/22-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-72",
+        "title": "21. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F21-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AxVoxFhjlg5C%2F720p%2FDEU_HCTV_0080_0629_013730_20260921_2.mp4",
+        "seconds": 155,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sun, 20 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/21-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-73",
+        "title": "20. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F20-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AZdC31490LPh%2F720p%2FDEU_HCTV_0080_0628_013730_20260920_1.mp4",
+        "seconds": 211,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sat, 19 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/20-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-74",
+        "title": "19. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F19-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AjAWnE2QBX7C%2F720p%2FDEU_HCTV_0080_0627_013730_20260919_7.mp4",
+        "seconds": 193,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Fri, 18 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/19-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-75",
+        "title": "18. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F18-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AFQJYZyBnwc1%2F720p%2FDEU_HCTV_0080_0626_013730_20260918_6.mp4",
+        "seconds": 155,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Thu, 17 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/18-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-76",
+        "title": "17. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F17-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3Aiecslh3t2IG%2F720p%2FDEU_HCTV_0080_0625_013730_20260917_5.mp4",
+        "seconds": 296,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Wed, 16 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/17-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-77",
+        "title": "16. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F16-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3Av7ufVvCQC6j%2F720p%2FDEU_HCTV_0080_0624_013730_20260916_4.mp4",
+        "seconds": 205,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Tue, 15 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/16-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-78",
+        "title": "15. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F15-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3A8xhDNUmMlur%2F720p%2FDEU_HCTV_0080_0623_013730_20260915_3.mp4",
+        "seconds": 153,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Mon, 14 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/15-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-79",
+        "title": "14. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F14-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AsFbsVZphQPz%2F720p%2FDEU_HCTV_0080_0622_013730_20260914_2.mp4",
+        "seconds": 215,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sun, 13 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/14-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-80",
+        "title": "13. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F13-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3A3ZvPCqKrUee%2F720p%2FDEU_HCTV_0080_0621_013730_20260913_1.mp4",
+        "seconds": 190,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sat, 12 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/13-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-81",
+        "title": "12. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F12-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AZV10PBofzzI%2F720p%2FDEU_HCTV_0080_0620_013730_20260912_7.mp4",
+        "seconds": 213,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Fri, 11 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/12-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-82",
+        "title": "11. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F11-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AIjo09Zh4b2z%2F720p%2FDEU_HCTV_0080_0619_013730_20260911_6.mp4",
+        "seconds": 180,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Thu, 10 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/11-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-83",
+        "title": "10. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F10-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3A0Q84v2YVqg7%2F720p%2FDEU_HCTV_0080_0618_013730_20260910_5.mp4",
+        "seconds": 200,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Wed, 09 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/10-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-84",
+        "title": "9. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F9-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3A14m5eTH29Ld%2F720p%2FDEU_HCTV_0080_0617_013730_20260909_4.mp4",
+        "seconds": 206,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Tue, 08 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/9-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-85",
+        "title": "8. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F8-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3A46yhSjtgbl4%2F720p%2FDEU_HCTV_0080_0616_013730_20260908_3.mp4",
+        "seconds": 262,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Mon, 07 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/8-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-86",
+        "title": "7. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F7-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3ASTy8JA0vcZM%2F720p%2FDEU_HCTV_0080_0615_013730_20260907_2.mp4",
+        "seconds": 169,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sun, 06 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/7-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-87",
+        "title": "6. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F6-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3ArCsQcy4mQje%2F720p%2FDEU_HCTV_0080_0614_013730_20260906_1.mp4",
+        "seconds": 228,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sat, 05 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/6-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-88",
+        "title": "5. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F5-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3A0w5pRN33As4%2F720p%2FDEU_HCTV_0080_0613_013730_20260905_7.mp4",
+        "seconds": 196,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Fri, 04 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/5-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-89",
+        "title": "4. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F4-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AFpzre5KOFPJ%2F720p%2FDEU_HCTV_0080_0612_013730_20260904_6.mp4",
+        "seconds": 178,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Thu, 03 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/4-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-90",
+        "title": "3. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F3-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3Av2bdX9LzZEX%2F720p%2FDEU_HCTV_0080_0611_013730_20260903_5.mp4",
+        "seconds": 197,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Wed, 02 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/3-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-91",
+        "title": "2. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F2-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3ArGFA0y6sePQ%2F720p%2FDEU_HCTV_0080_0610_013730_20260902_4.mp4",
+        "seconds": 294,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Tue, 01 Sep 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/2-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-92",
+        "title": "1. September 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F1-september-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AYAYIHqIm0z5%2F720p%2FDEU_HCTV_0080_0609_013730_20260901_3.mp4",
+        "seconds": 194,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Mon, 31 Aug 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/1-september-2026"
+      },
+      {
+        "id": "wort-zum-tag-93",
+        "title": "31. August 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F31-august-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AKAhHQp9MQJg%2F720p%2FDEU_HCTV_0080_0608_013730_20260831_2.mp4",
+        "seconds": 194,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sun, 30 Aug 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/31-august-2026"
+      },
+      {
+        "id": "wort-zum-tag-94",
+        "title": "30. August 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F30-august-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AYV1fQIyiXnr%2F720p%2FDEU_HCTV_0080_0607_013730_20260830_1.mp4",
+        "seconds": 229,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sat, 29 Aug 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/30-august-2026"
+      },
+      {
+        "id": "wort-zum-tag-95",
+        "title": "29. August 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F29-august-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AgB2V88yabPQ%2F720p%2FDEU_HCTV_0080_0606_013730_20260829_7.mp4",
+        "seconds": 164,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Fri, 28 Aug 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/29-august-2026"
+      },
+      {
+        "id": "wort-zum-tag-96",
+        "title": "28. August 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F28-august-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3A7LIewxhpnFk%2F720p%2FDEU_HCTV_0080_0605_013730_20260828_6.mp4",
+        "seconds": 183,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Thu, 27 Aug 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/28-august-2026"
+      },
+      {
+        "id": "wort-zum-tag-97",
+        "title": "27. August 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F27-august-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3Aytw8pPTNgku%2F720p%2FDEU_HCTV_0080_0604_013730_20260827_5.mp4",
+        "seconds": 167,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Wed, 26 Aug 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/27-august-2026"
+      },
+      {
+        "id": "wort-zum-tag-98",
+        "title": "26. August 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F26-august-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AnA52wAT2033%2F720p%2FDEU_HCTV_0080_0603_013730_20260826_4.mp4",
+        "seconds": 186,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Tue, 25 Aug 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/26-august-2026"
+      },
+      {
+        "id": "wort-zum-tag-99",
+        "title": "25. August 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F25-august-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3Am6Jkmw0230T%2F720p%2FDEU_HCTV_0080_0602_013730_20260825_3.mp4",
+        "seconds": 172,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Mon, 24 Aug 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/25-august-2026"
+      },
+      {
+        "id": "wort-zum-tag-100",
+        "title": "24. August 2026",
+        "url": "https://frontend-api.hopeplatform.org/v1/media-library/podcast?domain=hopetv.de%2Fsendungen%2Fdas-wort-zum-tag%2F24-august-2026&url=https%3A%2F%2Fjstre.am%2Fvideos%2Fjsv%3AIxGbb5cpj8f%2F720p%2FDEU_HCTV_0080_0601_013730_20260824_2.mp4",
+        "seconds": 165,
+        "thumbnail": "https://images.hopesoftware.org/resize/L2ZpdF9jb3Zlcl9fd18xNDAwX19oXzE0MDBfX3FfNjAvaG9wZS1pbWFnZXMvNjI1NTVlNTg1NjFhYjA4ZGMxMGIwZjZkL0dOcjE3MzU3Mzc0Nzk4ODcucG5n/fit_cover__w_1400__h_1400__q_60/hope-images/62555e58561ab08dc10b0f6d/GNr1735737479887.png",
+        "published": "Sun, 23 Aug 2026 22:00:00 GMT",
+        "webUrl": "https://hopetv.de/sendungen/das-wort-zum-tag/24-august-2026"
+      }
+    ]
   },
   "routes": [
     {
       "path": "/",
-      "browse": "[folder('live', 'Hope TV – Livestream', '/live', null, true)]"
+      "browse": "[folder('live', 'Hope TV – Livestream', '/live', null, true), folder('wort-zum-tag', 'Das Wort zum Tag', '/wort-zum-tag', null, true)]"
     },
     {
       "path": "/live",
       "browse": "[file(datasets.live.id, datasets.live.title, datasets.live.url, { mediaType: 'video' })]",
       "playlist": "[file(datasets.live.id, datasets.live.title, datasets.live.url, { mediaType: 'video' })]"
+    },
+    {
+      "path": "/wort-zum-tag",
+      "browse": "map(datasets.wortZumTag, e => file(e.id, e.title, e.url, { mediaType: 'video', thumbnail: e.thumbnail, seconds: e.seconds }))",
+      "playlist": "map(datasets.wortZumTag, e => file(e.id, e.title, e.url, { mediaType: 'video', thumbnail: e.thumbnail, seconds: e.seconds }))"
     }
   ]
 }
