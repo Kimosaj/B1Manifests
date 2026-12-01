@@ -3,8 +3,8 @@
   "id": "canva",
   "name": "Canva",
   "logos": {
-    "light": "",
-    "dark": ""
+    "light": "https://www.canva.com/favicon.ico",
+    "dark": "https://www.canva.com/favicon.ico"
   },
   "hosts": [
     "api.canva.com",
@@ -24,7 +24,7 @@
     "authorizeUrl": "https://www.canva.com/api/oauth/authorize",
     "tokenUrl": "https://api.canva.com/rest/v1/oauth/token",
     "tokenEncoding": "form",
-    "clientId": "YOUR_CANVA_CLIENT_ID",
+    "clientId": "OC-AaIwT47Kp80I",
     "clientSecret": "secret:canva-client-secret",
     "scopes": [
       "folder:read",
