@@ -43,7 +43,7 @@
           "fetch": {
             "path": "/folders/root/items",
             "query": {
-              "item_types": "folder,design",
+              "item_types": "'folder,design'",
               "limit": "100"
             }
           },
@@ -59,7 +59,7 @@
           "fetch": {
             "path": "/folders/{params.folderId}/items",
             "query": {
-              "item_types": "folder,design",
+              "item_types": "'folder,design'",
               "limit": "100"
             }
           },
