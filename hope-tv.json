@@ -1,0 +1,39 @@
+{
+  "engine": 1,
+  "id": "hope-tv",
+  "name": "Hope TV",
+  "logos": {
+    "light": "https://images.hopesoftware.org/resize/L3dfNTAwX19xXzgwL2hvcGUtaW1hZ2VzLzYyNTU1ZTU4NTYxYWIwOGRjMTBiMGY2ZC9BSlExNzA2NjA0NDc0NTYwLnN2Zw/w_500__q_80/hope-images/62555e58561ab08dc10b0f6d/AJQ1706604474560.svg",
+    "dark": "https://images.hopesoftware.org/resize/L3dfNTAwX19xXzgwL2hvcGUtaW1hZ2VzLzYyNTU1ZTU4NTYxYWIwOGRjMTBiMGY2ZC80NVQxNzIxMzQwMTExMzE2LnN2Zw/w_500__q_80/hope-images/62555e58561ab08dc10b0f6d/45T1721340111316.svg"
+  },
+  "hosts": [
+    "customer-x8zydurm357k8j9p.cloudflarestream.com",
+    "hopetv.de"
+  ],
+  "requiresAuth": false,
+  "capabilities": {
+    "browse": true,
+    "playlist": true,
+    "instructions": false,
+    "mediaLicensing": false
+  },
+  "apiBase": "https://hopetv.de",
+  "datasets": {
+    "live": {
+      "id": "hope-tv-live",
+      "title": "Hope TV – Livestream",
+      "url": "https://customer-x8zydurm357k8j9p.cloudflarestream.com/5b46490d20cdd87fcac238b0027813e0/manifest/video.m3u8"
+    }
+  },
+  "routes": [
+    {
+      "path": "/",
+      "browse": "[folder('live', 'Hope TV – Livestream', '/live', null, true)]"
+    },
+    {
+      "path": "/live",
+      "browse": "[file(datasets.live.id, datasets.live.title, datasets.live.url, { mediaType: 'video' })]",
+      "playlist": "[file(datasets.live.id, datasets.live.title, datasets.live.url, { mediaType: 'video' })]"
+    }
+  ]
+}
