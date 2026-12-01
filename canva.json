@@ -1,0 +1,83 @@
+{
+  "engine": 1,
+  "id": "canva",
+  "name": "Canva",
+  "logos": {
+    "light": "",
+    "dark": ""
+  },
+  "hosts": [
+    "api.canva.com",
+    "www.canva.com",
+    "document-export.canva.com"
+  ],
+  "requiresAuth": true,
+  "capabilities": {
+    "browse": true,
+    "playlist": true,
+    "instructions": false,
+    "mediaLicensing": false
+  },
+  "apiBase": "https://api.canva.com/rest/v1",
+  "auth": {
+    "oauthBase": "https://api.canva.com/rest/v1/oauth",
+    "authorizeUrl": "https://www.canva.com/api/oauth/authorize",
+    "tokenUrl": "https://api.canva.com/rest/v1/oauth/token",
+    "tokenEncoding": "form",
+    "clientId": "YOUR_CANVA_CLIENT_ID",
+    "clientSecret": "secret:canva-client-secret",
+    "scopes": [
+      "folder:read",
+      "design:meta:read"
+    ],
+    "pkce": true
+  },
+  "cache": {
+    "ttlSeconds": 60
+  },
+  "routes": [
+    {
+      "path": "/",
+      "load": [
+        {
+          "fetch": {
+            "path": "/folders/root/items",
+            "query": {
+              "item_types": "folder,design",
+              "limit": "100"
+            }
+          },
+          "as": "rootItems"
+        }
+      ],
+      "browse": "map(list(rootItems, 'items'), x => x.type == 'folder' ? folder(x.folder.id, x.folder.name, '/' + x.folder.id, null, false) : folder(x.design.id, x.design.title || 'Canva design', '/design/' + x.design.id, x.design.thumbnail.url, true))"
+    },
+    {
+      "path": "/:folderId",
+      "load": [
+        {
+          "fetch": {
+            "path": "/folders/{params.folderId}/items",
+            "query": {
+              "item_types": "folder,design",
+              "limit": "100"
+            }
+          },
+          "as": "folderItems"
+        }
+      ],
+      "browse": "map(list(folderItems, 'items'), x => x.type == 'folder' ? folder(x.folder.id, x.folder.name, '/' + x.folder.id, null, false) : folder(x.design.id, x.design.title || 'Canva design', '/design/' + x.design.id, x.design.thumbnail.url, true))"
+    },
+    {
+      "path": "/design/:designId",
+      "load": [
+        {
+          "fetch": "/designs/{params.designId}",
+          "as": "design"
+        }
+      ],
+      "browse": "design && design.design ? [file(design.design.id, design.design.title || 'Canva design', design.design.thumbnail.url, { mediaType: 'image', thumbnail: design.design.thumbnail.url, downloadUrl: design.design.urls.view_url })] : []",
+      "playlist": "design && design.design && design.design.thumbnail ? [file(design.design.id, design.design.title || 'Canva design', design.design.thumbnail.url, { mediaType: 'image', thumbnail: design.design.thumbnail.url, downloadUrl: design.design.urls.view_url })] : null"
+    }
+  ]
+}
