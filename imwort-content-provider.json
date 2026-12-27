@@ -1,0 +1,152 @@
+{
+  "engine": 1,
+  "id": "imwort",
+  "name": "imWort",
+  "logos": {
+    "light": "",
+    "dark": ""
+  },
+  "hosts": [
+    "wiki.sabbatschule.at"
+  ],
+  "requiresAuth": false,
+  "capabilities": {
+    "browse": true,
+    "playlist": false,
+    "instructions": true,
+    "mediaLicensing": false
+  },
+  "apiBase": "https://wiki.sabbatschule.at",
+  "datasets": {
+    "catalog": [
+      {
+        "id": "q1-2027",
+        "title": "1. Vierteljahr 2027 – Prophetie fürs Leben",
+        "thumbnail": "",
+        "items": [
+          {
+            "id": "w01",
+            "title": "Lektion 01: Auf tönernen Füßen",
+            "subtitle": "26.12.2026–01.01.2027 · Daniel 2,31–45",
+            "url": "https://wiki.sabbatschule.at/images/d/da/ImWort_Studienheft_2027-1.pdf",
+            "downloadUrl": "https://wiki.sabbatschule.at/images/d/da/ImWort_Studienheft_2027-1.pdf"
+          },
+          {
+            "id": "w02",
+            "title": "Lektion 02: Das letzte Wort spricht Gott",
+            "subtitle": "02.–08.01.2027 · Daniel 7,15–28",
+            "url": "https://wiki.sabbatschule.at/images/d/da/ImWort_Studienheft_2027-1.pdf",
+            "downloadUrl": "https://wiki.sabbatschule.at/images/d/da/ImWort_Studienheft_2027-1.pdf"
+          },
+          {
+            "id": "w03",
+            "title": "Lektion 03: Wenn alles offenbar wird",
+            "subtitle": "09.–15.01.2027 · Offenbarung 20,11–15",
+            "url": "https://wiki.sabbatschule.at/images/d/da/ImWort_Studienheft_2027-1.pdf",
+            "downloadUrl": "https://wiki.sabbatschule.at/images/d/da/ImWort_Studienheft_2027-1.pdf"
+          },
+          {
+            "id": "w04",
+            "title": "Lektion 04: Wie lange noch?",
+            "subtitle": "16.–22.01.2027 · Daniel 8,1–14",
+            "url": "https://wiki.sabbatschule.at/images/d/da/ImWort_Studienheft_2027-1.pdf",
+            "downloadUrl": "https://wiki.sabbatschule.at/images/d/da/ImWort_Studienheft_2027-1.pdf"
+          },
+          {
+            "id": "w05",
+            "title": "Lektion 05: Du bist geliebt",
+            "subtitle": "23.–29.01.2027 · Daniel 9,20–27",
+            "url": "https://wiki.sabbatschule.at/images/d/da/ImWort_Studienheft_2027-1.pdf",
+            "downloadUrl": "https://wiki.sabbatschule.at/images/d/da/ImWort_Studienheft_2027-1.pdf"
+          },
+          {
+            "id": "w06",
+            "title": "Lektion 06: Dein Fall in guten Händen",
+            "subtitle": "30.01.–05.02.2027 · Hebräer 9,11–28",
+            "url": "https://wiki.sabbatschule.at/images/d/da/ImWort_Studienheft_2027-1.pdf",
+            "downloadUrl": "https://wiki.sabbatschule.at/images/d/da/ImWort_Studienheft_2027-1.pdf"
+          },
+          {
+            "id": "w07",
+            "title": "Lektion 07: Wenn die Welt wankt",
+            "subtitle": "06.–12.02.2027 · Matthäus 24,15–31",
+            "url": "https://wiki.sabbatschule.at/images/d/da/ImWort_Studienheft_2027-1.pdf",
+            "downloadUrl": "https://wiki.sabbatschule.at/images/d/da/ImWort_Studienheft_2027-1.pdf"
+          },
+          {
+            "id": "w08",
+            "title": "Lektion 08: Versorgt in Wüstenzeiten",
+            "subtitle": "13.–19.02.2027 · Offenbarung 12,1–17",
+            "url": "https://wiki.sabbatschule.at/images/d/da/ImWort_Studienheft_2027-1.pdf",
+            "downloadUrl": "https://wiki.sabbatschule.at/images/d/da/ImWort_Studienheft_2027-1.pdf"
+          },
+          {
+            "id": "w09",
+            "title": "Lektion 09: Treu gegen den Strom",
+            "subtitle": "20.–26.02.2027 · Offenbarung 13,1–10",
+            "url": "https://wiki.sabbatschule.at/images/d/da/ImWort_Studienheft_2027-1.pdf",
+            "downloadUrl": "https://wiki.sabbatschule.at/images/d/da/ImWort_Studienheft_2027-1.pdf"
+          },
+          {
+            "id": "w10",
+            "title": "Lektion 10: Wenn der Schein trügt",
+            "subtitle": "27.02.–05.03.2027 · Offenbarung 13,11–18",
+            "url": "https://wiki.sabbatschule.at/images/d/da/ImWort_Studienheft_2027-1.pdf",
+            "downloadUrl": "https://wiki.sabbatschule.at/images/d/da/ImWort_Studienheft_2027-1.pdf"
+          },
+          {
+            "id": "w11",
+            "title": "Lektion 11: Gute Nachricht für alle",
+            "subtitle": "06.–12.03.2027 · Offenbarung 14,1–12",
+            "url": "https://wiki.sabbatschule.at/images/d/da/ImWort_Studienheft_2027-1.pdf",
+            "downloadUrl": "https://wiki.sabbatschule.at/images/d/da/ImWort_Studienheft_2027-1.pdf"
+          },
+          {
+            "id": "w12",
+            "title": "Lektion 12: Wir haben eine Hoffnung …",
+            "subtitle": "13.–19.03.2027 · 1. Thessalonicher 4,13–18",
+            "url": "https://wiki.sabbatschule.at/images/d/da/ImWort_Studienheft_2027-1.pdf",
+            "downloadUrl": "https://wiki.sabbatschule.at/images/d/da/ImWort_Studienheft_2027-1.pdf"
+          },
+          {
+            "id": "w13",
+            "title": "Lektion 13: Versöhnt – verändert – gesandt",
+            "subtitle": "20.–26.03.2027 · 2. Korinther 5,11–21",
+            "url": "https://wiki.sabbatschule.at/images/d/da/ImWort_Studienheft_2027-1.pdf",
+            "downloadUrl": "https://wiki.sabbatschule.at/images/d/da/ImWort_Studienheft_2027-1.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  "routes": [
+    {
+      "path": "/",
+      "browse": "map(datasets.catalog, c => folder(c.id, c.title, '/' + c.id, c.thumbnail, false))"
+    },
+    {
+      "path": "/:quarterId",
+      "load": [
+        {
+          "let": {
+            "quarter": "find(datasets.catalog, c => c.id == params.quarterId)"
+          }
+        }
+      ],
+      "browse": "quarter ? map(quarter.items, i => folder(i.id, i.title, '/' + params.quarterId + '/' + i.id, '', true)) : []"
+    },
+    {
+      "path": "/:quarterId/:lessonId",
+      "load": [
+        {
+          "let": {
+            "quarter": "find(datasets.catalog, c => c.id == params.quarterId)",
+            "lesson": "quarter ? find(quarter.items, i => i.id == params.lessonId) : null"
+          }
+        }
+      ],
+      "browse": "lesson ? [] : []",
+      "instructions": "lesson ? { name: lesson.title, items: [], downloads: [download('Studienheft als PDF öffnen', lesson.downloadUrl, { id: lesson.id, fileType: 'pdf' })] } : null"
+    }
+  ]
+}
